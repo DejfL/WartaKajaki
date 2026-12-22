@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="pl">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>
+        (function(w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({
+                'gtm.start': new Date().getTime(),
+                event: 'gtm.js'
+            });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-NPBKPF7T');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <script>
+        window.addEventListener("message", function(event) {
+
+            // akceptujemy tylko wiadomości z iframe
+            if (event.origin !== "https://rezerwacja.wioso.pl") {
+                return;
+            }
+
+            if (event.data.event !== "purchase") {
+                return;
+            }
+
+            dataLayer.push({
+                event: "purchase",
+                transaction_id: event.data.transactionId,
+                value: event.data.value,
+                currency: event.data.currency
+            });
+        });
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Kajaki Częstochowa Mirów – Kłobukowice | Spływ Kajakowy Wartą | Warta Kajaki</title>
+
+    <meta name="description" content="Spływ kajakowy Częstochowa-Mirów – Kłobukowice Przystań Tyrolki. Jedna z najpiękniejszych tras kajakowych na Warcie. Około 13 km malowniczej rzeki, jurajskie krajobrazy, transport kajaków i rezerwacja online.">
+
+    <meta name="keywords" content="kajaki Częstochowa, kajaki Mirów, kajaki Kłobukowice, spływ kajakowy Częstochowa, spływ kajakowy Mirów, spływ kajakowy Kłobukowice, kajaki Warta, spływy kajakowe Warta, wypożyczalnia kajaków Częstochowa, kajaki Jura Krakowsko-Częstochowska, Warta Kajaki">
+
+    <meta name="author" content="Warta Kajaki">
+    <meta name="robots" content="index,follow">
+
+    <link rel="canonical" href="https://wartakajaki.pl/czestochowa-mirow-klobukowice.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pl_PL">
+    <meta property="og:site_name" content="Warta Kajaki">
+
+    <meta property="og:title" content="Kajaki Częstochowa Mirów – Kłobukowice | Spływ Kajakowy Wartą">
+
+    <meta property="og:description" content="Poznaj najpopularniejszą trasę kajakową na Warcie. Spływ z Częstochowy-Mirowa do Kłobukowic przez malowniczy przełom Warty i Jurę Krakowsko-Częstochowską.">
+
+    <meta property="og:url" content="https://wartakajaki.pl/czestochowa-mirow-klobukowice.html">
+
+    <meta property="og:image" content="https://wartakajaki.pl/assets/images/trasy/1.webp">
+
+    <meta property="og:image:alt" content="Spływ kajakowy Częstochowa Mirów Kłobukowice">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:title" content="Kajaki Częstochowa Mirów – Kłobukowice">
+
+    <meta name="twitter:description" content="Malowniczy spływ kajakowy Wartą z Częstochowy-Mirowa do Kłobukowic.">
+
+    <meta name="twitter:image" content="https://wartakajaki.pl/assets/images/trasy/1.webp">
+
+    <link rel="stylesheet" href="assets/libs/owl.carousel/dist/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/libs/aos-master/dist/aos.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <link rel="shortcut icon" href="assets/images/logos/logoWhiteCrop.ico" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NPBKPF7T"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <header class="header border-4 border-primary border-top position-fixed start-0 top-0 w-100">
+        <div class="container">
+            <div class="header-wrapper d-flex align-items-center justify-content-between">
+
+                <div class="logo">
+                    <a class="logo-white" href="index.html">
+                        <img src="assets/images/logos/logo_white.png" alt="logo" height="80">
+                    </a>
+
+                    <a class="logo-dark" href="index.html">
+                        <img src="assets/images/logos/logo_black.png" alt="logo" height="80">
+                    </a>
+                </div>
+
+                <div class="d-flex align-items-center gap-4">
+
+                    <div class="btn-group">
+
+                        <button class="btn btn-secondary toggle-menu round-45 p-2 d-flex align-items-center justify-content-center bg-white rounded-circle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside">
+
+                        <iconify-icon
+                            icon="solar:hamburger-menu-line-duotone"
+                            class="menu-icon fs-8 text-dark">
+                        </iconify-icon>
+
+                    </button>
+
+                        <ul class="dropdown-menu dropdown-menu-end p-4">
+
+                            <div class="d-flex flex-column gap-6">
+
+                                <div class="hstack justify-content-between border-bottom pb-6">
+                                    <p class="mb-0 fs-5 text-dark">Menu</p>
+                                    <button type="button" class="btn-close opacity-75"></button>
+                                </div>
+
+                                <div class="d-flex flex-column gap-3">
+
+                                    <ul class="header-menu list-unstyled mb-0 d-flex flex-column gap-2">
+
+                                        <li class="header-item">
+                                            <a href="#home" class="header-link active hstack gap-2 fs-7 fw-bold text-dark">
+                                                <img src="assets/images/svgs/secondary-leaf.svg" width="20" height="20" class="img-fluid animate-spin"> Home
+                                            </a>
+                                        </li>
+
+                                        <li class="header-item">
+                                            <a href="#onas" class="header-link hstack gap-2 fs-7 fw-bold text-dark">
+                                                <img src="assets/images/svgs/secondary-leaf.svg" width="20" height="20" class="img-fluid animate-spin"> O nas
+                                            </a>
+                                        </li>
+
+                                        <li class="header-item">
+                                            <a href="#uslugi" class="header-link hstack gap-2 fs-7 fw-bold text-dark">
+                                                <img src="assets/images/svgs/secondary-leaf.svg" width="20" height="20" class="img-fluid animate-spin"> Usługi
+                                            </a>
+                                        </li>
+
+                                        <!-- TRASY -->
+
+                                        <li class="header-item">
+
+                                            <a href="#" class="header-link hstack gap-2 fs-7 fw-bold text-dark submenu-toggle">
+
+                                                <img src="assets/images/svgs/secondary-leaf.svg" width="20" height="20" class="img-fluid animate-spin"> Trasy
+
+                                                <span class="ms-auto submenu-icon">+</span>
+
+                                            </a>
+
+                                            <ul class="submenu-menu list-unstyled d-none mt-2 ms-4">
+
+                                                <li class="mb-2">
+                                                    <a class="text-dark text-decoration-none" href="czestochowa-mirow-klobukowice.html">
+                                                    Częstochowa–Mirów → Kłobukowice Przystań Tyrolki
+                                                </a>
+                                                </li>
+
+                                                <li class="mb-2">
+                                                    <a class="text-dark text-decoration-none" href="klobukowice-karczewice.html">
+                                                    Kłobukowice Przystań Tyrolki → Karczewice
+                                                </a>
+                                                </li>
+
+                                                <li>
+                                                    <a class="text-dark text-decoration-none" href="czestochowa-mirow-karczewice.html">
+                                                    Częstochowa–Mirów → Karczewice
+                                                </a>
+                                                </li>
+
+                                            </ul>
+
+                                        </li>
+
+                                        <li class="header-item">
+                                            <a href="#galeria" class="header-link hstack gap-2 fs-7 fw-bold text-dark">
+                                                <img src="assets/images/svgs/secondary-leaf.svg" width="20" height="20" class="img-fluid animate-spin"> Galeria
+                                            </a>
+                                        </li>
+
+                                        <li class="header-item">
+                                            <a href="#rezerwacja" class="header-link hstack gap-2 fs-7 fw-bold text-dark">
+                                                <img src="assets/images/svgs/secondary-leaf.svg" width="20" height="20" class="img-fluid animate-spin"> Rezerwacja
+                                            </a>
+                                        </li>
+
+                                        <li class="header-item">
+                                            <a href="#opinie" class="header-link hstack gap-2 fs-7 fw-bold text-dark">
+                                                <img src="assets/images/svgs/secondary-leaf.svg" width="20" height="20" class="img-fluid animate-spin"> Opinie
+                                            </a>
+                                        </li>
+
+                                        <li class="header-item">
+                                            <a href="#faqs" class="header-link hstack gap-2 fs-7 fw-bold text-dark">
+                                                <img src="assets/images/svgs/secondary-leaf.svg" width="20" height="20" class="img-fluid animate-spin"> FAQ
+                                            </a>
+                                        </li>
+
+                                        <li class="header-item">
+                                            <a href="#mail" class="header-link hstack gap-2 fs-7 fw-bold text-dark">
+                                                <img src="assets/images/svgs/secondary-leaf.svg" width="20" height="20" class="img-fluid animate-spin"> Mail
+                                            </a>
+                                        </li>
+
+                                        <li class="header-item">
+                                            <a href="#kontakt" class="header-link hstack gap-2 fs-7 fw-bold text-dark">
+                                                <img src="assets/images/svgs/secondary-leaf.svg" width="20" height="20" class="img-fluid animate-spin"> Kontakt
+                                            </a>
+                                        </li>
+
+                                    </ul>
+
+                                </div>
+
+                                <div>
+
+                                    <a class="text-dark">Zadzwoń</a>
+
+                                    <br>
+
+                                    <a class="fs-8 text-dark fw-bold" href="tel:+48601799141" id="phone_link3">
+                                    +48 601 799 141
+                                </a>
+
+                                    <br>
+
+                                    <a class="fs-8 text-dark fw-bold" href="tel:+48609036486" id="phone_link4">
+                                    +48 609 036 486
+                                </a>
+
+                                </div>
+
+                            </div>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <div class="page-wrapper overflow-hidden">
+        <section class="banner-section banner-inner-section position-relative overflow-hidden d-flex align-items-end" style="background-image: url(assets/images/trasy/1.webp);">
+
+            <div class="container">
+
+                <div class="d-flex flex-column gap-4 pb-5 pb-xl-10 position-relative z-1">
+
+                    <div class="row align-items-center">
+
+                        <div class="col-xl-6">
+
+                            <div class="d-flex align-items-center gap-4" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">
+
+                                <p class="mb-0 text-white fs-5 text-opacity-75">
+                                    <span class="text-primary">Spływ kajakowy Częstochowa–Mirów → Kłobukowice</span> – najpopularniejsza trasa kajakowa na Warcie prowadząca przez malowniczy Mirowski Przełom Warty, jurajskie skały oraz urokliwe meandry
+                                    rzeki.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex align-items-end gap-3" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+
+                        <h1 class="mb-0 fs-14 text-white lh-1">
+                            Częstochowa–Mirów<br>
+                            <span class="text-primary">→ Kłobukowice</span>
+                        </h1>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="project-detail py-5 py-lg-11 py-xl-12">
+
+            <div class="container">
+
+                <div class="d-flex flex-column gap-5 gap-xl-11">
+
+                    <!-- Parametry trasy -->
+
+                    <div class="d-flex flex-column gap-8">
+
+                        <div class="d-md-flex align-items-center gap-4 gap-lg-8" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+
+                            <div class="d-flex flex-column gap-2 py-2 pe-4 pe-lg-8 border-end">
+                                <p class="mb-0">Trasa</p>
+                                <p class="mb-0 text-dark fs-5 fw-medium">
+                                    Częstochowa–Mirów → Kłobukowice
+                                </p>
+                            </div>
+
+                            <div class="d-flex flex-column gap-2 py-2 pe-4 pe-lg-8 border-end">
+                                <p class="mb-0">Długość spływu</p>
+                                <p class="mb-0 text-dark fs-5 fw-medium">
+                                    około 13 km
+                                </p>
+                            </div>
+
+                            <div class="d-flex flex-column gap-2 py-2 pe-4 pe-lg-8 border-end">
+                                <p class="mb-0">Czas trwania</p>
+                                <p class="mb-0 text-dark fs-5 fw-medium">
+                                    3–4 godziny
+                                </p>
+                            </div>
+
+                            <div class="d-flex flex-column gap-2 py-2">
+                                <p class="mb-0">Poziom trudności</p>
+                                <p class="mb-0 text-dark fs-5 fw-medium">
+                                    Łatwy / Średni
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Opis -->
+
+                    <div class="row gap-4 gap-lg-0">
+
+                        <div class="col-lg-4">
+
+                            <h2 class="fs-13 mb-0" data-aos="fade-right" data-aos-delay="200" data-aos-duration="1000">
+
+                                Opis trasy
+
+                            </h2>
+
+                        </div>
+
+                        <div class="col-lg-8">
+
+                            <div data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+
+                                <p class="fs-5 mb-6">
+
+                                    Spływ kajakowy z Częstochowy-Mirowa do Kłobukowic to jedna z najpiękniejszych tras na rzece Warcie. Odcinek prowadzi przez malowniczy Mirowski Przełom Warty, gdzie rzeka meandruje pomiędzy wapiennymi skałami Jury Krakowsko-Częstochowskiej oraz zielonymi
+                                    terenami doliny Warty.
+
+                                </p>
+
+                                <p class="fs-5 mb-6">
+
+                                    Trasa jest idealna zarówno dla osób rozpoczynających swoją przygodę z kajakarstwem, jak i dla rodzin z dziećmi oraz grup zorganizowanych. Spokojny nurt rzeki pozwala cieszyć się pięknem przyrody, obserwować ptaki oraz odpocząć od miejskiego zgiełku. Po
+                                    drodze mijamy urokliwe zakola Warty, lasy, łąki oraz miejscowość Mstów.
+
+                                </p>
+
+                                <p class="fs-5 mb-6">
+
+                                    Nasza przystań końcowa znajduje się w Kłobukowicach, gdzie czeka wygodne miejsce do zakończenia spływu, parking oraz możliwość zorganizowania ogniska lub spotkania integracyjnego.
+
+                                </p>
+
+                                <p class="fs-5 mb-0">
+
+                                    Trasa Częstochowa–Mirów → Kłobukowice to doskonały wybór dla wszystkich, którzy chcą poznać najpiękniejszy fragment Warty i aktywnie spędzić czas na świeżym powietrzu.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Mapa -->
+
+                    <div class="row">
+
+                        <div class="col-12">
+
+                            <h2 class="fs-13 mb-5" data-aos="fade-up" data-aos-duration="1000">
+
+                                Mapa trasy
+
+                            </h2>
+
+                            <div data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+
+                                <iframe src="https://rezerwacja.wioso.pl/trailMap?renterId=211&startPointId=83&stopPointId=1111&showAppBar=false" title="Mapa trasy Częstochowa–Mirów → Kłobukowice" style="width:100%;height:630px;border:none;border-radius:20px;overflow:hidden;box-shadow:0 4px 8px rgba(0,0,0,.1);">
+                        </iframe>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+    </div>
+
+    <footer class="footer bg-dark py-5 py-lg-11 py-xl-12" id="kontakt">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-5 mb-8 mb-xl-0">
+                    <div class="d-flex flex-column gap-8 pe-xl-5">
+                        <h2 class="mb-0 text-white">Chcesz popłynąć z nami?</h2>
+                        <div class="d-flex flex-column gap-2">
+                            <a href="mailto:kajaki@tyrolki" class="link-hover hstack gap-3 text-white fs-5">
+                                <iconify-icon icon="lucide:arrow-up-right" class="fs-7 text-primary"></iconify-icon>
+                                kajaki@tyrolki
+                            </a>
+                            <a href="https://maps.app.goo.gl/CRvGrFmpWinerg2q9" target="_blank" class="link-hover hstack gap-3 text-white fs-5">
+                                <iconify-icon icon="lucide:map-pin" class="fs-7 text-primary"></iconify-icon>
+                                ul. Akacjowa 15, 42-244 Kłobukowice
+                            </a>
+                            <a href="tel:+48601799141" class="link-hover hstack gap-3 text-white fs-5" id="phone_link1">
+                                <iconify-icon icon="lucide:phone" class="fs-7 text-primary"></iconify-icon>
+                                +48 601 799 141
+                            </a>
+                            <a href="tel:+48609036486" class="link-hover hstack gap-3 text-white fs-5" id="phone_link2">
+                                <iconify-icon icon="lucide:phone" class="fs-7 text-primary"></iconify-icon>
+                                +48 609 036 486
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-xl-2 mb-8 mb-xl-0">
+                    <ul class="footer-menu list-unstyled mb-0 d-flex flex-column gap-2">
+                        <li><a class="link-hover fs-5 text-white" href="#home">Home</a></li>
+                        <li><a class="link-hover fs-5 text-white" href="#oNas">O nas</a></li>
+                        <li><a class="link-hover fs-5 text-white" href="#uslugi">Usługi</a></li>
+                        <li><a class="link-hover fs-5 text-white" href="#galeria">Galeria</a></li>
+                        <li><a class="link-hover fs-5 text-white" href="#rezerwacja">Rezerwacja</a></li>
+                        <li><a class="link-hover fs-5 text-white" href="#opinie">Opinie</a></li>
+                        <li><a class="link-hover fs-5 text-white" href="#faqs">FAQs</a></li>
+                        <li><a class="link-hover fs-5 text-white" href="#mail">Mail</a></li>
+                        <li><a class="link-hover fs-5 text-white" href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 col-xl-2 mb-8 mb-xl-0">
+                    <ul class="footer-menu list-unstyled mb-0 d-flex flex-column gap-2">
+                        <li><a class="link-hover fs-5 text-white" href="https://www.facebook.com/Tyrolkipl.WartaKajaki">Facebook</a></li>
+                        <li><a class="link-hover fs-5 text-white" href="https://www.instagram.com/tyrolki.pl_wartakajaki/">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 col-xl-2 mb-8 mb-xl-0">
+                    <div class="credits kodozaur-credits">
+                        <div class="kodozaur-designed">
+                            <span class="designed-text">Designed by</span>
+                            <a class="kodozaur-logo" href="https://kodozaur.pl/" target="_blank">
+                                <svg width="26" height="26" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M6 30 L6 22 L3 22 L3 18 L11 18 L11 11 L15 11 L15 4 L29 4 L29 7 L33 7 L33 15 L26 15 L26 11 L19 11 L19 22 L22 22 L22 30 L18 30 L18 26 L15 26 L15 30 Z" stroke-linecap="square"/>
+                                </svg>
+                                <span>Kodozaur</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="get-template hstack gap-2">
+
+        <button class="btn bg-primary p-2 round-52 rounded-circle hstack justify-content-center flex-shrink-0" id="scrollToTopBtn">
+      <iconify-icon icon="lucide:arrow-up" class="fs-7 text-dark"></iconify-icon>
+    </button>
+    </div>
+
+
+    <script src="assets/libs/jquery/dist/jquery.min.js"></script>
+    <script src="assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/libs/owl.carousel/dist/owl.carousel.min.js"></script>
+    <script src="assets/libs/aos-master/dist/aos.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <!-- solar icons -->
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
+</body>
+
+</html>

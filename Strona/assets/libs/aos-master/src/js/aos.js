@@ -1,9 +1,3 @@
-/**
- * *******************************************************
- * AOS (Animate on scroll) - wowjs alternative
- * made to animate elements on scroll in both directions
- * *******************************************************
- */
 
 import styles from './../sass/aos.scss';
 

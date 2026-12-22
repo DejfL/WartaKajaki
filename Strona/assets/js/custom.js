@@ -65,7 +65,7 @@ $(function () {
           step: function (now) {
             $(this).text(Math.ceil(now));
           },
-        }
+        },
       );
   });
 
@@ -95,5 +95,29 @@ $(function () {
   // Aos
   AOS.init({
     once: true,
+  });
+});
+
+document.querySelectorAll(".submenu-toggle").forEach((btn) => {
+  btn.addEventListener("click", function (e) {
+    e.preventDefault();
+
+    const menu = this.nextElementSibling;
+
+    menu.classList.toggle("d-none");
+
+    const icon = this.querySelector(".submenu-icon");
+
+    icon.textContent = menu.classList.contains("d-none") ? "+" : "−";
+  });
+});
+
+document.querySelectorAll(".btn-close").forEach((btn) => {
+  btn.addEventListener("click", function () {
+    const menu = this.closest(".dropdown-menu");
+    const toggle = menu.parentElement.querySelector(
+      "[data-bs-toggle='dropdown']",
+    );
+    bootstrap.Dropdown.getOrCreateInstance(toggle).hide();
   });
 });

@@ -17429,3 +17429,85 @@ ul {
     color: var(--bs-dark);
     background-color: var(--bs-white);
 }
+
+
+/* ===== Submenu Trasy ===== */
+
+.submenu-toggle {
+    cursor: pointer;
+    user-select: none;
+}
+
+.submenu-menu {
+    margin: 10px 0 5px 35px;
+    padding: 0;
+}
+
+.submenu-menu li {
+    list-style: none;
+    margin: 8px 0;
+}
+
+.submenu-menu a {
+    display: block;
+    color: #333;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.submenu-menu a:hover {
+    color: var(--bs-primary);
+    padding-left: 8px;
+}
+
+.kodozaur-designed {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.designed-text {
+    font-size: 11px;
+    color: #777;
+    line-height: 1;
+}
+
+.kodozaur-logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+}
+
+.kodozaur-logo svg {
+    color: #fdd101;
+}
+
+.kodozaur-logo span {
+    font-size: 13px;
+    font-weight: 700;
+    color: white;
+    line-height: 1;
+}
+
+.kodozaur-logo:hover span {
+    color: #fdd101;
+}
+
+@media (max-width: 768px) {
+    .kodozaur-designed {
+        align-items: center;
+    }
+}
+
+.submenu-icon {
+    margin-left: auto;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    transition: .2s;
+}
